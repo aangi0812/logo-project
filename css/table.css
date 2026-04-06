@@ -1,0 +1,121 @@
+
+.fa-primary{
+    color: #147b82 !important;
+}
+
+
+body {
+    /*text-align: center;*/
+    letter-spacing: 1px;
+    padding: 30px 0;
+    overflow-x: hidden;
+}
+form {
+    margin-bottom: 20px;
+    margin-left: 28px;
+}
+
+div {
+    padding-right: 10px;
+    padding-bottom: 5px;
+    padding-left: 15px;
+}
+
+h3 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+    color: #147b82;
+    font-weight: 500;
+}
+h4{
+    display: flex;
+    justify-content: center;
+    color:#147b82 ;
+}
+small{
+    display: flex;
+    justify-content: end;
+    color: #147b82;
+    margin-bottom: 25px;
+}
+.image {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+input[type=submit] {
+    background-color: #147b82;
+    color: white;
+    padding: 6px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background-color: #66dfe7;
+}
+
+
+.loader {
+    border: 1px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 5px solid #147b82;
+    width: 50px;
+    height: 50px;
+    -webkit-animation: spin 2s linear infinite; /* Safari */
+    animation: spin 2s linear infinite;
+    margin:auto;
+    left:0;
+    right:0;
+    top:0;
+    bottom:0;
+    position:fixed;
+
+
+}
+
+/* Safari */
+@-webkit-keyframes spin {
+    0% { -webkit-transform: rotate(0deg); }
+    100% { -webkit-transform: rotate(360deg); }
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+a{
+    cursor: pointer;
+}
+
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+    border-bottom: 1px dotted black;
+}
+
+.tooltip .tooltiptext {
+    visibility: hidden;
+    width: 120px;
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    left: 50%;
+    margin-left: -60px;
+}
+
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+}
